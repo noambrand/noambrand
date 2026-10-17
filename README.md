@@ -1,33 +1,38 @@
 ## Hi, I'm Noam 👋
 
-I build **one-click installers for [Claude Code](https://claude.com/claude-code)** so anyone can go from a fresh machine to a working AI dev terminal in under a minute — no Node.js / Git / shell-config rabbit holes, no fighting Windows Terminal, and (finally) proper Hebrew / Arabic / Persian rendering.
+I build tools that let people who don't write code get real work out of [Claude Code](https://claude.com/claude-code), Anthropic's AI agent. I also run guided sessions for people who want it working on their own Excel files.
 
 ---
 
-### 🚀 Projects
+### 🚀 Free and open source
 
-**[kivun-terminal](https://github.com/noambrand/kivun-terminal)** &nbsp;·&nbsp; ![stars](https://img.shields.io/github/stars/noambrand/kivun-terminal?style=flat-square&label=) ![last commit](https://img.shields.io/github/last-commit/noambrand/kivun-terminal?style=flat-square&label=)
-> One-click Claude Code installer for **Windows + macOS**. Bundles Node.js, Git, Windows Terminal theme, live status bar, folder picker with named profiles, and right-click launch. Zero-to-Claude in under a minute.
+**[ClaudeCode Launchpad CLI](https://github.com/noambrand/Launchpad-CLI)** &nbsp;·&nbsp; ![stars](https://img.shields.io/github/stars/noambrand/Launchpad-CLI?style=flat-square&label=) ![last commit](https://img.shields.io/github/last-commit/noambrand/Launchpad-CLI?style=flat-square&label=)
+> Point it at a folder, describe the job in your own language, and Claude Code does the work on your own files. Built for people who do not write code. Windows 10/11 and macOS 12+, MIT licence.
 
-**[kivun-terminal-wsl](https://github.com/noambrand/kivun-terminal-wsl)** &nbsp;·&nbsp; ![stars](https://img.shields.io/github/stars/noambrand/kivun-terminal-wsl?style=flat-square&label=) ![last commit](https://img.shields.io/github/last-commit/noambrand/kivun-terminal-wsl?style=flat-square&label=)
-> The only Claude Code terminal that renders **Hebrew, Arabic, and Persian** correctly, with a BiDi wrapper for mixed RTL + LTR text. One-click WSL2 + Konsole installer on Windows; shell installers on Linux (apt / dnf / pacman / zypper).
+**[Kivun Terminal](https://github.com/noambrand/kivun-terminal-wsl)** &nbsp;·&nbsp; ![stars](https://img.shields.io/github/stars/noambrand/kivun-terminal-wsl?style=flat-square&label=) ![last commit](https://img.shields.io/github/last-commit/noambrand/kivun-terminal-wsl?style=flat-square&label=)
+> Claude Code with right-to-left text rendered correctly: Hebrew, Arabic, Persian and eight more languages. Runs on Windows through WSL2 and Konsole, and on Linux. MIT licence.
 
-🌐 **Project site:** [claudecode-launchpad.netlify.app](https://claudecode-launchpad.netlify.app/)
+🌐 **Project site:** [claudecode-launchpad.netlify.app](https://claudecode-launchpad.netlify.app/?utm_source=github&utm_medium=owned&utm_campaign=20261017-ai-training-1&utm_content=20261017-ai-training-1)
 
 ---
 
-### 🛠 What you'll find in my repos
+### 📊 For people who work in Excel
 
-- **Installers that actually install** — no `please run these 14 commands first` README. Click, wait, done.
-- **RTL-correct terminals** — Hebrew/Arabic/Persian rendered the way readers expect, including mixed-direction lines.
-- **Windows-first, but not Windows-only** — macOS and Linux paths held to the same standard.
-- **Pragmatic tooling** — built to ship to non-developer users, not just other devs.
+**[Claude Code for Excel](https://excel-claude-code.netlify.app/en?utm_source=github&utm_medium=owned&utm_campaign=20261017-ai-training-1&utm_content=20261017-ai-training-1)** &nbsp;·&nbsp; [in Hebrew](https://excel-claude-code.netlify.app/?utm_source=github&utm_medium=owned&utm_campaign=20261017-ai-training-1&utm_content=20261017-ai-training-1)
+> Guided sessions over Zoom for people who live in Excel and don't code. You describe in plain words what needs to happen: merge tables, clean data, build a recurring report. It gets done on a copy of your file, and you approve every step. One track for an individual, one for a company, with the price on the page.
+
+**[VBridge Agent](https://vbridge.netlify.app/?utm_source=github&utm_medium=owned&utm_campaign=20261017-ai-training-1&utm_content=20261017-ai-training-1)**
+> For VBA developers. It puts Claude Code inside the Excel VBA development loop: Claude writes the VBA, imports it, runs the code, reads the error log and fixes the root cause. No copy-paste between a chat window and the VBA editor.
+
+**[Excel Armor](https://excel-armor.com/?utm_source=github&utm_medium=owned&utm_campaign=20261017-ai-training-1&utm_content=20261017-ai-training-1)**
+> VBA protection for developers who hand out workbooks and add-ins: a quick protection path, or a move to a compiled .NET XLL. Not sure how exposed your code is? The [free self-assessment](https://excel-armor.com/check?utm_source=github&utm_medium=owned&utm_campaign=20261017-ai-training-1&utm_content=20261017-ai-training-1) takes about two minutes and gives you a grade and your weakest links.
 
 ---
 
 ### 📬 Get in touch
 
-- GitHub: [@noambrand](https://github.com/noambrand)
+- Email: [noambbb@gmail.com](mailto:noambbb@gmail.com)
+- LinkedIn: [noambrand](https://www.linkedin.com/in/noambrand/)
 - Listed on [awesome-opensource-israel](https://github.com/lirantal/awesome-opensource-israel)
 
-If kivun-terminal saved you a setup headache, a ⭐ on the repos is the best thank-you.
+If one of these saved you a setup headache, a ⭐ on the repo is the best thank-you.
