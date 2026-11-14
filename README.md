@@ -12,6 +12,9 @@ I build tools that let people who don't write code get real work out of [Claude 
 **[Kivun Terminal](https://github.com/noambrand/kivun-terminal-wsl)** &nbsp;·&nbsp; ![stars](https://img.shields.io/github/stars/noambrand/kivun-terminal-wsl?style=flat-square&label=) ![last commit](https://img.shields.io/github/last-commit/noambrand/kivun-terminal-wsl?style=flat-square&label=)
 > Claude Code with right-to-left text rendered correctly: Hebrew, Arabic, Persian and eight more languages. Runs on Windows through WSL2 and Konsole, and on Linux. MIT licence.
 
+**[AI Time Estimator](https://github.com/noambrand/ai-time-estimator)** &nbsp;·&nbsp; ![stars](https://img.shields.io/github/stars/noambrand/ai-time-estimator?style=flat-square&label=) ![last commit](https://img.shields.io/github/last-commit/noambrand/ai-time-estimator?style=flat-square&label=)
+> Ask Claude Code how long a task will take and get an answer in its own working minutes, measured on your machine, instead of a human guess like "2–3 days". It checks itself after every task and corrects its ranges. Claude Code plugin, one-command install, MIT licence.
+
 🌐 **Project site:** [claudecode-launchpad.netlify.app](https://claudecode-launchpad.netlify.app/?utm_source=github&utm_medium=owned&utm_campaign=20261017-ai-training-1&utm_content=20261017-ai-training-1)
 
 ---
