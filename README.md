@@ -7,7 +7,7 @@ I build tools around [Claude Code](https://claude.com/claude-code), Anthropic's 
 ### 🚀 Free and open source
 
 **[ClaudeCode Launchpad CLI](https://github.com/noambrand/Launchpad-CLI)** &nbsp;·&nbsp; ![stars](https://img.shields.io/github/stars/noambrand/Launchpad-CLI?style=flat-square&label=) ![last commit](https://img.shields.io/github/last-commit/noambrand/Launchpad-CLI?style=flat-square&label=)
-> Claude Code in a window anyone can use: pick a folder, type what you need in any language, and watch it work on your files. Live usage-limit bar, voice alerts, saved profiles, right-to-left Hebrew and Arabic. The real terminal stays underneath, so every flag and slash command works. Windows 10/11 and macOS 12+, free, MIT licence.
+> Claude Code in a window anyone can use: pick a folder, type what you need in any language, and watch it work on your files. Live usage-limit bar, voice alerts, saved profiles, right-to-left Hebrew and Arabic. The real terminal stays underneath, so every flag and slash command works. Also runs Codex, Copilot and Antigravity. Windows 10/11 and macOS 12+, free, MIT licence.
 
 **[Kivun Terminal](https://github.com/noambrand/kivun-terminal-wsl)** &nbsp;·&nbsp; ![stars](https://img.shields.io/github/stars/noambrand/kivun-terminal-wsl?style=flat-square&label=) ![last commit](https://img.shields.io/github/last-commit/noambrand/kivun-terminal-wsl?style=flat-square&label=)
 > Claude Code with right-to-left text rendered correctly: Hebrew, Arabic, Persian and eight more languages. Runs on Windows through WSL2 and Konsole, and on Linux. MIT licence.
