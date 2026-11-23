@@ -1,13 +1,13 @@
 ## Hi, I'm Noam 👋
 
-I build tools that let people who don't write code get real work out of [Claude Code](https://claude.com/claude-code), Anthropic's AI agent. I also run guided sessions for people who want it working on their own Excel files.
+I build tools around [Claude Code](https://claude.com/claude-code), Anthropic's AI agent: a window that people who don't write code can work in, with the full terminal kept underneath for those who do. I also run guided sessions for people who want it working on their own Excel files.
 
 ---
 
 ### 🚀 Free and open source
 
 **[ClaudeCode Launchpad CLI](https://github.com/noambrand/Launchpad-CLI)** &nbsp;·&nbsp; ![stars](https://img.shields.io/github/stars/noambrand/Launchpad-CLI?style=flat-square&label=) ![last commit](https://img.shields.io/github/last-commit/noambrand/Launchpad-CLI?style=flat-square&label=)
-> Point it at a folder, describe the job in your own language, and Claude Code does the work on your own files. Built for people who do not write code. Windows 10/11 and macOS 12+, MIT licence.
+> Claude Code in a window anyone can use: pick a folder, type what you need in any language, and watch it work on your files. Live usage-limit bar, voice alerts, saved profiles, right-to-left Hebrew and Arabic. The real terminal stays underneath, so every flag and slash command works. Windows 10/11 and macOS 12+, free, MIT licence.
 
 **[Kivun Terminal](https://github.com/noambrand/kivun-terminal-wsl)** &nbsp;·&nbsp; ![stars](https://img.shields.io/github/stars/noambrand/kivun-terminal-wsl?style=flat-square&label=) ![last commit](https://img.shields.io/github/last-commit/noambrand/kivun-terminal-wsl?style=flat-square&label=)
 > Claude Code with right-to-left text rendered correctly: Hebrew, Arabic, Persian and eight more languages. Runs on Windows through WSL2 and Konsole, and on Linux. MIT licence.
